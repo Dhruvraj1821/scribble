@@ -1,0 +1,14 @@
+{
+  "name": "scribble-game",
+  "version": "1.0.0",
+  "description": "2-player scribble game",
+  "scripts": {
+    "install:all": "npm install && cd client && npm install",
+    "dev": "node server/index.js",
+    "build": "cd client && npm run build",
+    "start": "node server/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
